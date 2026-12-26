@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="bn">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#12372a" />
+    <title>স্মার্ট নাগরিক সেবা | নাগরিক সনদ সিস্টেম</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%231b4d3b'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-size='32' fill='white'%3Es%3C/text%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="top-strip">
+      <div class="container top-strip-inner">
+        <span>গণপ্রজাতন্ত্রী বাংলাদেশ সরকার</span>
+        <div class="top-links">
+          <button class="lang-btn active" data-lang="bn">বাংলা</button>
+          <button class="lang-btn" data-lang="en">English</button>
+          <span class="top-divider"></span>
+          <a href="#help">সহায়তা</a>
+        </div>
+      </div>
+    </div>
+
+    <header class="main-header">
+      <div class="container header-inner">
+        <a class="brand" href="#" aria-label="হোম">
+          <div class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="28" fill="none" stroke="currentColor" stroke-width="3"/><path d="M32 10v44M17 18l30 28M47 18L17 46" stroke="currentColor" stroke-width="2"/><circle cx="32" cy="32" r="8" fill="currentColor"/></svg>
+          </div>
+          <div>
+            <strong>স্মার্ট নাগরিক সেবা</strong>
+            <span>মুক্তা নগর পৌরসভা</span>
+          </div>
+        </a>
+        <nav class="main-nav" aria-label="প্রধান নেভিগেশন">
+          <a class="active" href="#home">হোম</a>
+          <a href="#services">সেবাসমূহ</a>
+          <a href="#status">আবেদন অনুসরণ</a>
+          <a href="#news">সংবাদ ও নোটিশ</a>
+        </nav>
+        <button class="login-btn" id="loginBtn">
+          <svg viewBox="0 0 24 24"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm-7 8a7 7 0 0 1 14 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          নাগরিক লগইন
+        </button>
+        <button class="menu-btn" id="menuBtn" aria-label="মেনু"><span></span><span></span><span></span></button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-pattern"></div>
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <div class="eyebrow"><span></span> ডিজিটাল নাগরিক সেবা</div>
+            <h1>নাগরিক সনদ আবেদন<br />এখন <em>খুবই সহজ</em></h1>
+            <p>ঘরে বসেই প্রয়োজনীয় সনদের আবেদন করুন, অনলাইনে ফি প্রদান করুন এবং রিয়েল-টাইমে আবেদনটির অবস্থান জানুন।</p>
+            <div class="hero-actions">
+              <button class="btn btn-primary" id="newApplicationBtn">নতুন আবেদন করুন <span>→</span></button>
+              <button class="btn btn-secondary" id="trackHeroBtn">
+                <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6" fill="none" stroke="currentColor" stroke-width="2"/><path d="m16 16 4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                আবেদন খুঁজুন
+              </button>
+            </div>
+          </div>
+          <div class="hero-visual" aria-label="ডিজিটাল নাগরিক সেবা উদাহরণ">
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+            <div class="portal-card">
+              <div class="portal-head">
+                <div class="mini-seal">বাংলাদেশ</div>
+                <div><small>গণপ্রজাতন্ত্রী বাংলাদেশ সরকার</small><strong>নাগরিক সনদপত্র</strong></div>
+              </div>
+              <div class="certificate-watermark">সনদ</div>
+              <div class="certificate-lines">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="certificate-person">
+                <div class="person-avatar">
+                  <svg viewBox="0 0 80 80"><circle cx="40" cy="28" r="15" fill="#d9aa78"/><path d="M15 72c2-18 12-27 25-27s23 9 25 27" fill="#1f6049"/></svg>
+                </div>
+                <div><small>নাগরিকের নাম</small><strong>মোঃ রাহাত ইসলাম</strong></div>
+              </div>
+              <div class="verified"><span>✓</span> সত্যায়িত</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="quick-actions" id="services">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <span class="section-kicker">এক নজরে সেবা</span>
+              <h2>আপনার প্রয়োজনীয় সেবা বেছে নিন</h2>
+            </div>
+            <a href="#all-services">সকল সেবা <span>→</span></a>
+          </div>
+          <div class="service-grid" id="all-services">
+            <button class="service-card" data-service="চারিত্রিক সনদ">
+              <span class="service-icon green">
+                <svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="9" r="2.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M8.5 15c.7-2 6.3-2 7 0M8 18h8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+              </span>
+              <span><strong>চারিত্রিক সনদ</strong><small>অনলাইন আবেদনের জন্য</small></span>
+              <i>→</i>
+            </button>
+            <button class="service-card" data-service="নাগরিকত্ব সনদ">
+              <span class="service-icon gold">
+                <svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.4 7.7-8 9-4.6-1.3-8-4-8-9V6l8-3Z" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M8.5 12l2.2 2.2 4.8-5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+              </span>
+              <span><strong>নাগরিকত্ব সনদ</strong><small>বাংলা ও ইংরেজি</small></span>
+              <i>→</i>
+            </button>
+            <button class="service-card" data-service="উত্তরাধিকার সনদ">
+              <span class="service-icon blue">
+                <svg viewBox="0 0 24 24"><path d="M4 20V8l8-5 8 5v12M8 20v-7h8v7M3 20h18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <span><strong>উত্তরাধিকার সনদ</strong><small>দ্রুত যাচাই ও প্রদান</small></span>
+              <i>→</i>
+            </button>
+            <button class="service-card" data-service="ওয়ারিশ সনদ">
+              <span class="service-icon coral">
+                <svg viewBox="0 0 24 24"><circle cx="8" cy="8" r="3" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="16" cy="8" r="3" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M2.5 20c.5-4 2.7-6 5.5-6s5 2 5.5 6M11 20c.5-3.5 2.3-5.5 5-5.5s4.5 2 5 5.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+              </span>
+              <span><strong>ওয়ারিশ সনদ</strong><small>ব্যক্তিগত ও জমি ওয়ারিশ</small></span>
+              <i>→</i>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="status-section" id="status">
+        <div class="container status-layout">
+          <div class="status-card">
+            <div class="status-icon">
+              <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6" fill="none" stroke="currentColor" stroke-width="2"/><path d="m16 16 4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </div>
+            <div>
+              <span class="status-label">আবেদন অনুসরণ</span>
+              <h3>আপনার সনদ প্রস্তুতির অবস্থান জানুন</h3>
+              <div class="tracking-form">
+                <input id="trackingInput" type="text" placeholder="আবেদন নম্বর লিখুন" aria-label="আবেদন নম্বর" />
+                <button id="trackBtn">অনুসরণ করুন</button>
+              </div>
+              <div id="trackingResult" class="tracking-result" role="status"></div>
+            </div>
+          </div>
+          <aside class="notice-card" id="news">
+            <div class="notice-head"><h3>সর্বশেষ নোটিশ</h3><a href="#">সকল নোটিশ</a></div>
+            <a class="notice-item" href="#">
+              <span class="notice-date"><strong>১৮</strong><small>ডিসেম্বর</small></span>
+              <span><strong>ডিজিটাল সেবার নতুন নির্দেশনা</strong><small>আবেদন প্রক্রিয়া সহজীকরণ</small></span>
+            </a>
+            <a class="notice-item" href="#">
+              <span class="notice-date"><strong>১২</strong><small>ডিসেম্বর</small></span>
+              <span><strong>নগর সেবায় নতুন অফিসিয়াল</strong><small>সেবামূলক কার্যক্রম ঘোষণা</small></span>
+            </a>
+          </aside>
+        </div>
+      </section>
+
+      <section class="stats">
+        <div class="container stats-grid">
+          <div><strong>২৫,০০০+</strong><span>সফল আবেদন</span></div>
+          <div><strong>১২+</strong><span>অনলাইন সেবা</span></div>
+          <div><strong>৯৮%</strong><span>নাগরিক সন্তুষ্টি</span></div>
+          <div><strong>৩ দিন</strong><span>গড় সেবা সময়</span></div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="help">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <div class="brand-mark small">স</div>
+          <div><strong>স্মার্ট নাগরিক সেবা</strong><span>মুক্তা নগর পৌরসভা</span></div>
+        </div>
+        <p>সকল নাগরিক সেবার আধুনিক, স্বচ্ছ এবং সহজ অনলাইন প্ল্যাটফর্ম।</p>
+        <div class="footer-help">
+          <span>হেল্পলাইন</span>
+          <strong>১৬৫১৫</strong>
+        </div>
+      </div>
+    </footer>
+
+    <div class="modal-backdrop" id="applicationModal" aria-hidden="true">
+      <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <button class="modal-close" id="modalClose" aria-label="বন্ধ করুন">×</button>
+        <span class="modal-kicker">অনলাইন আবেদন</span>
+        <h2 id="modalTitle">নতুন সনদ আবেদন</h2>
+        <form id="applicationForm">
+          <label>আবেদনের ধরন
+            <select id="certificateType" required>
+              <option value="চারিত্রিক সনদ">চারিত্রিক সনদ</option>
+              <option value="নাগরিকত্ব সনদ">নাগরিকত্ব সনদ</option>
+              <option value="উত্তরাধিকার সনদ">উত্তরাধিকার সনদ</option>
+              <option value="ওয়ারিশ সনদ">ওয়ারিশ সনদ</option>
+            </select>
+          </label>
+          <div class="form-row">
+            <label>পূর্ণ নাম (বাংলা)<input id="applicantName" type="text" placeholder="যেমন: মোঃ রাহাত ইসলাম" required /></label>
+            <label>জাতীয় পরিচয়পত্র<input type="text" inputmode="numeric" placeholder="১৭-সংখ্যার নম্বর" required /></label>
+          </div>
+          <div class="form-row">
+            <label>মোবাইল নম্বর<input type="tel" inputmode="tel" placeholder="০১XXXXXXXXX" required /></label>
+            <label>জন্ম তারিখ<input type="date" required /></label>
+          </div>
+          <button class="btn btn-primary form-submit" type="submit">আবেদন জমা দিন <span>→</span></button>
+        </form>
+        <div class="success-state" id="successState">
+          <div class="success-mark">✓</div>
+          <h3>আবেদন সফলভাবে জমা হয়েছে</h3>
+          <p>আপনার আবেদন নম্বর</p>
+          <strong id="applicationNumber">NSC-000000</strong>
+          <button class="btn btn-primary" id="successClose">ঠিক আছে</button>
+        </div>
+      </div>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>
